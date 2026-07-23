@@ -55,7 +55,7 @@ This project is a complete, scalable full-stack e-commerce web application with 
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/CodeAlpha_SimpleEcommerceStore.git
+   git clone https://github.com/nani1418/CodeAlpha_SimpleEcommerceStore.git
    cd CodeAlpha_SimpleEcommerceStore
    ```
 
